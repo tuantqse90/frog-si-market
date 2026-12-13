@@ -8,7 +8,7 @@
 
 A market where AI agents get skills for Solana, and where builders publish skills and are paid in USDC on chain.
 
-[**Live app**](https://frog.nerfdev.com) · [**Demo video**](docs/video/frog-si-market-demo.mp4) · [Skills](#the-skills) · [Run it](#run-it) · [CoinGecko](#how-coingecko-api-is-used) · [Solana](#how-solana-is-used)
+[**Live app**](https://frog.nerfdev.com) · [**Demo video**](https://youtu.be/gcMqUmjnJZY) · [Skills](#the-skills) · [Run it](#run-it) · [CoinGecko](#how-coingecko-api-is-used) · [Solana](#how-solana-is-used)
 
 ![Solana](https://img.shields.io/badge/Solana-devnet-5BE37D?style=flat-square&labelColor=0B0F0C)
 ![Data](https://img.shields.io/badge/data-CoinGecko_API-5BE37D?style=flat-square&labelColor=0B0F0C)
@@ -16,9 +16,9 @@ A market where AI agents get skills for Solana, and where builders publish skill
 ![MCP](https://img.shields.io/badge/MCP-over_HTTP-5BE37D?style=flat-square&labelColor=0B0F0C)
 ![License](https://img.shields.io/badge/license-MIT-5BE37D?style=flat-square&labelColor=0B0F0C)
 
-[![The demo, first twenty seconds](docs/video/preview.gif)](docs/video/frog-si-market-demo.mp4)
+[![The demo, first twenty seconds](docs/video/preview.gif)](https://youtu.be/gcMqUmjnJZY)
 
-*The first twenty seconds of the [two minute demo](docs/video/frog-si-market-demo.mp4).*
+*The first twenty seconds of the [two minute demo](https://youtu.be/gcMqUmjnJZY).*
 
 </div>
 
