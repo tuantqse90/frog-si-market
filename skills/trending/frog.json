@@ -1,0 +1,26 @@
+{
+ "order": 7,
+ "name": "Trending Now",
+ "category": "trading",
+ "summary": "What is trending on Solana over the last 5 minutes to 24 hours.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "trending",
+  "hot",
+  "movers",
+  "top",
+  "gainers",
+  "now",
+  "solana"
+ ],
+ "example": {
+  "ask": "What is trending on Solana right now?",
+  "run": "python3 scripts/trending.py --duration 1h"
+ },
+ "tools": [
+  "trending"
+ ],
+ "icon": "M4 17l5-5 3.5 3.5L20 8 M15 8h5v5",
+ "image": "/avatars/trending.jpg"
+}

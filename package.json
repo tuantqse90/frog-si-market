@@ -1,0 +1,14 @@
+{
+  "name": "frog-si-market",
+  "private": true,
+  "scripts": {
+    "setup": "cd server && bun install && cd ../web && bun install",
+    "build": "cd web && bun run build",
+    "start": "bun --env-file=.env server/src/index.ts",
+    "dev": "bun --env-file=.env --watch server/src/index.ts",
+    "test": "cd server && bun test",
+    "e2e": "bun --env-file=.env server/test/e2e.ts",
+    "skills": "sh scripts/sync-skills.sh",
+    "e2e:browser": "bun --env-file=.env server/test/browser-buy.ts"
+  }
+}

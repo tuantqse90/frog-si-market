@@ -1,0 +1,29 @@
+{
+ "order": 19,
+ "name": "Daily Brief",
+ "category": "monitoring",
+ "summary": "An agent that writes Solana's market brief on a timer and posts it to Telegram.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "brief",
+  "daily",
+  "morning",
+  "market",
+  "summary",
+  "report",
+  "telegram",
+  "pulse",
+  "overview",
+  "solana"
+ ],
+ "example": {
+  "ask": "Send me a Solana market brief every morning.",
+  "run": "python3 scripts/daily_brief.py --every 86400 --telegram"
+ },
+ "tools": [
+  "pulse"
+ ],
+ "icon": "M5 4.5h11l3 3v12H5Z M8 9h8 M8 12.5h8 M8 16h5",
+ "image": "/avatars/daily-brief.jpg"
+}

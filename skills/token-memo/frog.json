@@ -1,0 +1,31 @@
+{
+ "order": 1,
+ "name": "Token Memo",
+ "category": "research",
+ "summary": "A due diligence memo on any Solana token, with a source on every figure.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "due diligence",
+  "dd",
+  "memo",
+  "research",
+  "token",
+  "safe",
+  "rug",
+  "mint authority",
+  "freeze",
+  "liquidity",
+  "holders",
+  "solana"
+ ],
+ "example": {
+  "ask": "Write me a due diligence memo on BONK.",
+  "run": "python3 scripts/token_memo.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ "tools": [
+  "token-memo"
+ ],
+ "icon": "M6 3.5h8l4 4V20.5H6Z M14 3.5v4h4 M9 12h6 M9 16h6",
+ "image": "/avatars/token-memo.jpg"
+}

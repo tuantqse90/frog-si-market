@@ -1,0 +1,30 @@
+{
+ "order": 20,
+ "name": "Treasury Watch",
+ "category": "monitoring",
+ "summary": "Watches a treasury wallet and raises the alarm when it breaks the policy you set.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "treasury",
+  "dao",
+  "multisig",
+  "squads",
+  "runway",
+  "stablecoin",
+  "exposure",
+  "policy",
+  "alert",
+  "wallet",
+  "solana"
+ ],
+ "example": {
+  "ask": "Watch our treasury and tell me if any token goes over 40% of it.",
+  "run": "python3 scripts/treasury_watch.py 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM --max-token-share 40 --min-stable 100000"
+ },
+ "tools": [
+  "wallet-xray"
+ ],
+ "icon": "M4.5 9.5 12 4.5l7.5 5v10h-15Z M12 12.5v3.5 M12 10.4v.2",
+ "image": "/avatars/treasury-watch.jpg"
+}

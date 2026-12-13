@@ -1,0 +1,30 @@
+{
+ "order": 5,
+ "name": "Pool Scout",
+ "category": "monitoring",
+ "summary": "Screens new Solana pools on its own and posts the ones that pass to Telegram.",
+ "priceUsd": 2,
+ "version": "1.0.0",
+ "keywords": [
+  "new pools",
+  "scout",
+  "screen",
+  "launch",
+  "sniper",
+  "telegram",
+  "alert",
+  "monitor",
+  "daily brief",
+  "megafilter",
+  "solana"
+ ],
+ "example": {
+  "ask": "Watch new Solana pools and send me the ones that pass.",
+  "run": "python3 scripts/pool_scout.py --watch 3600 --telegram"
+ },
+ "tools": [
+  "pool-scout"
+ ],
+ "icon": "M12 3.5a8.5 8.5 0 1 0 0 17a8.5 8.5 0 1 0 0-17Z M12 8.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7Z M14.5 9.5l4-4",
+ "image": "/avatars/pool-scout.jpg"
+}

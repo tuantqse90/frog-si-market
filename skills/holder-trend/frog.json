@@ -1,0 +1,26 @@
+{
+ "order": 14,
+ "name": "Holder Trend",
+ "category": "research",
+ "summary": "Is a Solana token gaining or losing holders? 7 days, 30 days or all time.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "holders",
+  "growth",
+  "trend",
+  "adoption",
+  "holder count",
+  "history",
+  "solana"
+ ],
+ "example": {
+  "ask": "Is BONK gaining or losing holders this month?",
+  "run": "python3 scripts/holder_trend.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 --days 30"
+ },
+ "tools": [
+  "holder-trend"
+ ],
+ "icon": "M4 19.5h16 M6 15l4-4 3 3 5.5-6.5",
+ "image": "/avatars/holder-trend.jpg"
+}

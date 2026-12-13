@@ -1,0 +1,29 @@
+{
+ "order": 18,
+ "name": "Venue Map",
+ "category": "trading",
+ "summary": "Where a Solana token really trades: volume and liquidity by DEX.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "dex",
+  "venue",
+  "where",
+  "exchange",
+  "raydium",
+  "orca",
+  "meteora",
+  "pump",
+  "volume share",
+  "solana"
+ ],
+ "example": {
+  "ask": "Which DEX does BONK trade on most?",
+  "run": "python3 scripts/venue_map.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ "tools": [
+  "venues"
+ ],
+ "icon": "M4.5 9.5 12 4.5l7.5 5 M6 9.5v9 M10 9.5v9 M14 9.5v9 M18 9.5v9 M4 19.5h16",
+ "image": "/avatars/venue-map.jpg"
+}

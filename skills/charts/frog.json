@@ -1,0 +1,27 @@
+{
+ "order": 9,
+ "name": "Charts",
+ "category": "research",
+ "summary": "Candles for any Solana token on any timeframe, with the window's high, low and volume.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "chart",
+  "candles",
+  "ohlcv",
+  "price history",
+  "high",
+  "low",
+  "timeframe",
+  "solana"
+ ],
+ "example": {
+  "ask": "How did BONK trade over the last two days?",
+  "run": "python3 scripts/charts.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 --timeframe 4h --limit 12"
+ },
+ "tools": [
+  "candles"
+ ],
+ "icon": "M7 4v16 M5.5 8h3v7h-3Z M12 6v14 M10.5 9.5h3v6h-3Z M17 3.5v13 M15.5 6h3v6.5h-3Z",
+ "image": "/avatars/charts.jpg"
+}

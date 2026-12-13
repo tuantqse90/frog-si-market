@@ -1,0 +1,13 @@
+# docker compose -f deploy/compose.yml up -d --build     (run from the repo root, with .env beside this file's parent)
+name: frog
+services:
+  market:
+    build: ..
+    restart: unless-stopped
+    env_file: ../.env
+    ports:
+      - "127.0.0.1:7712:8787"
+    volumes:
+      - data:/data
+volumes:
+  data:

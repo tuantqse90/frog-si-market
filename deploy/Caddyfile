@@ -1,0 +1,5 @@
+# Frog SI Market: /opt/frog-si-market, one container on 127.0.0.1:7712 (deploy/compose.yml).
+frog.nerfdev.com {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:7712
+}

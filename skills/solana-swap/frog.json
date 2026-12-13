@@ -1,0 +1,29 @@
+{
+ "order": 6,
+ "name": "Solana Swap",
+ "category": "trading",
+ "summary": "Swap any Solana token through Jupiter, checked against CoinGecko's price first. You sign.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "swap",
+  "buy",
+  "sell",
+  "jupiter",
+  "trade",
+  "sol",
+  "usdc",
+  "memecoin",
+  "unsigned transaction",
+  "solana"
+ ],
+ "example": {
+  "ask": "Swap 0.1 SOL to BONK from my wallet.",
+  "run": "python3 scripts/solana_swap.py So11111111111111111111111111111111111111112 DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 100000000 --wallet <your wallet>"
+ },
+ "tools": [
+  "swap"
+ ],
+ "icon": "M4 8.5h13l-3.5-3.5 M20 15.5H7l3.5 3.5",
+ "image": "/avatars/solana-swap.jpg"
+}

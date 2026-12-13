@@ -1,0 +1,28 @@
+{
+ "order": 12,
+ "name": "Token Stats",
+ "category": "research",
+ "summary": "One Solana token by the numbers, from 5 minutes to 24 hours.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "stats",
+  "numbers",
+  "buys",
+  "sells",
+  "buyers",
+  "sellers",
+  "volume",
+  "windows",
+  "solana"
+ ],
+ "example": {
+  "ask": "Give me BONK's numbers for the last hour.",
+  "run": "python3 scripts/token_stats.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ "tools": [
+  "token-stats"
+ ],
+ "icon": "M4.5 4.5h15v15h-15Z M4.5 9.5h15 M9.5 9.5v10 M14.5 9.5v10",
+ "image": "/avatars/token-stats.jpg"
+}

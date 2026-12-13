@@ -1,0 +1,26 @@
+{
+ "order": 4,
+ "name": "Holder Map",
+ "category": "research",
+ "summary": "Who holds a Solana token, and how much of it sits in the top wallets.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "holders",
+  "top holders",
+  "whales",
+  "concentration",
+  "distribution",
+  "supply",
+  "solana"
+ ],
+ "example": {
+  "ask": "Who are the biggest holders of BONK?",
+  "run": "python3 scripts/holders.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ "tools": [
+  "holders"
+ ],
+ "icon": "M12 3.5a8.5 8.5 0 1 0 8.5 8.5H12Z M15.5 3.6a8.5 8.5 0 0 1 4.9 4.9h-4.9Z",
+ "image": "/avatars/holders.jpg"
+}

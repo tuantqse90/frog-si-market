@@ -1,0 +1,26 @@
+{
+ "order": 15,
+ "name": "Wallet X-ray",
+ "category": "research",
+ "summary": "What a Solana wallet holds and what it is worth, token by token.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "wallet",
+  "portfolio",
+  "holdings",
+  "balance",
+  "net worth",
+  "positions",
+  "solana"
+ ],
+ "example": {
+  "ask": "What does this wallet hold?",
+  "run": "python3 scripts/wallet_xray.py 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM"
+ },
+ "tools": [
+  "wallet-xray"
+ ],
+ "icon": "M4 7.5h14.5a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 18Z M4 7.5V6A1.5 1.5 0 0 1 5.5 4.5H16 M15.5 13.5h1",
+ "image": "/avatars/wallet-xray.jpg"
+}

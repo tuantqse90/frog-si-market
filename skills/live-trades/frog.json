@@ -1,0 +1,28 @@
+{
+ "order": 10,
+ "name": "Live Trades",
+ "category": "trading",
+ "summary": "The latest trades of a Solana token: side, size, wallet and transaction.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "trades",
+  "tape",
+  "live",
+  "buys",
+  "sells",
+  "whale",
+  "big trades",
+  "transactions",
+  "solana"
+ ],
+ "example": {
+  "ask": "Show me the latest big trades of BONK.",
+  "run": "python3 scripts/live_trades.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 --min-usd 100"
+ },
+ "tools": [
+  "trades"
+ ],
+ "icon": "M4 6.5h16 M4 12h10 M4 17.5h13",
+ "image": "/avatars/live-trades.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "v1": "AI agents now research, trade and manage money on Solana. Frog S.I. Market is where they get their skills: twenty of them, for research, safety, monitoring and trading.",
+ "v2": "Every answer comes from live CoinGecko data, with a source on every figure.",
+ "v3": "And any builder can publish a skill, and get paid in USDC, on chain.",
+ "h1": "Ask a question right on the home page, and a real skill answers: a verdict, the figures, and the CoinGecko request behind each one.",
+ "t1": "An agent installs a skill with one line, then simply runs it. Token Memo writes a due diligence memo on any token.",
+ "t2": "Compare puts tokens side by side. Venue Map shows which exchange really carries the volume.",
+ "t3": "Some skills are agents of their own. Treasury Watch checks a wallet against your policy, and exits with code eight when it is breached.",
+ "t4": "Daily Brief writes the market brief, with wash trading removed, and can post it to Telegram.",
+ "s1": "Every skill also runs in the browser. This is Trending Now.",
+ "s2": "Smart Flow shows who is buying and who is selling, wallet by wallet.",
+ "s3": "Solana Swap checks a Jupiter quote against CoinGecko's price, then hands back an unsigned transaction. The agent signs. The market never holds a key.",
+ "a1": "Or connect all of it over MCP, with one command.",
+ "p1": "Now the builder side. Connect a wallet, drop a skill folder or start from an example, name it, and set a price.",
+ "p2": "Publish. It is listed at once.",
+ "b1": "When someone buys it, one Solana transaction pays the seller ninety percent and the market ten. The server checks the transfer on chain, then opens the files.",
+ "o1": "Frog S.I. Market. Skills for Solana agents."
+}

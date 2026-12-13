@@ -1,0 +1,29 @@
+{
+ "order": 16,
+ "name": "Price Watch",
+ "category": "monitoring",
+ "summary": "Waits until a Solana token crosses a price you set, then says so.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "price",
+  "alert",
+  "watch",
+  "wait",
+  "level",
+  "cross",
+  "above",
+  "below",
+  "monitor",
+  "solana"
+ ],
+ "example": {
+  "ask": "Tell me when BONK goes above $0.000002.",
+  "run": "python3 scripts/price_watch.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 --above 0.000002"
+ },
+ "tools": [
+  "price"
+ ],
+ "icon": "M12 5a6 6 0 0 0-6 6v3.5L4.5 17h15L18 14.5V11a6 6 0 0 0-6-6Z M10 19.5a2 2 0 0 0 4 0",
+ "image": "/avatars/price-watch.jpg"
+}

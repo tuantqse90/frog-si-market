@@ -1,0 +1,27 @@
+{
+ "order": 13,
+ "name": "Liquidity Watch",
+ "category": "safety",
+ "summary": "Where a Solana token's liquidity sits, how much is locked, and how new its pools are.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "liquidity",
+  "pools",
+  "locked",
+  "lp",
+  "rug",
+  "depth",
+  "dex",
+  "solana"
+ ],
+ "example": {
+  "ask": "Is BONK's liquidity locked, and where is it?",
+  "run": "python3 scripts/liquidity_watch.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ "tools": [
+  "liquidity"
+ ],
+ "icon": "M12 3.5c3.5 4.5 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.5-6.5 6-11Z",
+ "image": "/avatars/liquidity-watch.jpg"
+}

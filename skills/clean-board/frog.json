@@ -1,0 +1,29 @@
+{
+ "order": 8,
+ "name": "Clean Board",
+ "category": "trading",
+ "summary": "Solana's 24 hour volume board with wash trading and thin pools taken out.",
+ "priceUsd": 1.5,
+ "version": "1.0.0",
+ "keywords": [
+  "board",
+  "volume",
+  "top",
+  "wash trading",
+  "bots",
+  "screen",
+  "meme",
+  "memecoin",
+  "24h",
+  "solana"
+ ],
+ "example": {
+  "ask": "Show me today's top Solana tokens without the wash traded ones.",
+  "run": "python3 scripts/clean_board.py"
+ },
+ "tools": [
+  "board"
+ ],
+ "icon": "M4.5 5.5h15l-5.5 6.5v6l-4 2v-8Z",
+ "image": "/avatars/clean-board.jpg"
+}

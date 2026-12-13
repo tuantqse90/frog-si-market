@@ -1,0 +1,26 @@
+{
+ "order": 17,
+ "name": "Compare",
+ "category": "research",
+ "summary": "Two to six Solana tokens side by side, on the numbers that matter.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "compare",
+  "versus",
+  "vs",
+  "side by side",
+  "comparables",
+  "peers",
+  "solana"
+ ],
+ "example": {
+  "ask": "Compare BONK and WIF.",
+  "run": "python3 scripts/compare.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+ },
+ "tools": [
+  "compare"
+ ],
+ "icon": "M12 4v16 M5 8h5 M5 12h5 M5 16h5 M14 8h5 M14 12h5 M14 16h5",
+ "image": "/avatars/compare.jpg"
+}

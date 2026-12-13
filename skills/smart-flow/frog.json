@@ -1,0 +1,28 @@
+{
+ "order": 11,
+ "name": "Smart Flow",
+ "category": "research",
+ "summary": "Who is buying and who is selling a Solana token, wallet by wallet.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "flow",
+  "accumulation",
+  "smart money",
+  "net buyers",
+  "sellers",
+  "whales",
+  "wallets",
+  "who is buying",
+  "solana"
+ ],
+ "example": {
+  "ask": "Who is accumulating BONK right now?",
+  "run": "python3 scripts/smart_flow.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ "tools": [
+  "flow"
+ ],
+ "icon": "M5 19V9 M10 19V5 M15 19v-7 M20 19V8",
+ "image": "/avatars/smart-flow.jpg"
+}

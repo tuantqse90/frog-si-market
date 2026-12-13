@@ -1,0 +1,29 @@
+{
+ "order": 3,
+ "name": "Why It Moved",
+ "category": "research",
+ "summary": "Explains a Solana token's price move from volume, traders and its largest trades.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "why",
+  "moved",
+  "pump",
+  "dump",
+  "price move",
+  "volume",
+  "whale",
+  "trades",
+  "explain",
+  "solana"
+ ],
+ "example": {
+  "ask": "Why did BONK move today?",
+  "run": "python3 scripts/why_moved.py DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ "tools": [
+  "why-moved"
+ ],
+ "icon": "M3.5 15h4l2.5-8 4 12 2.5-7h4",
+ "image": "/avatars/why-moved.jpg"
+}

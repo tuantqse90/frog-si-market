@@ -1,0 +1,30 @@
+{
+ "order": 2,
+ "name": "Price Guard",
+ "category": "safety",
+ "summary": "Checks a swap quote against CoinGecko's price and blocks a bad one before your agent signs.",
+ "priceUsd": 0,
+ "version": "1.0.0",
+ "keywords": [
+  "price check",
+  "guard",
+  "swap",
+  "quote",
+  "slippage",
+  "jupiter",
+  "sandwich",
+  "block",
+  "trade safety",
+  "solana",
+  "agent"
+ ],
+ "example": {
+  "ask": "Before you swap 1 SOL to BONK, check the quote is fair.",
+  "run": "python3 scripts/price_guard.py So11111111111111111111111111111111111111112 DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 1000000000"
+ },
+ "tools": [
+  "price-guard"
+ ],
+ "icon": "M12 3.5 19 6v5.5c0 4.4-3 7.8-7 9-4-1.2-7-4.6-7-9V6Z M9 12l2.2 2.2L15.5 10",
+ "image": "/avatars/price-guard.jpg"
+}
